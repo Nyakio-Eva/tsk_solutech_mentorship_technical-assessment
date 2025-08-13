@@ -22,3 +22,19 @@ Given a list of services with ratings, return the top 3 in descending order.
   { "name": "Tutoring", "rating": 4.6 }
 ]
 ```
+### Pseudocode
+ALGORITHM ReturnTop3Services
+
+INPUT= services (list of service objects with name and rating)
+OUTPUT= top3Services (list of top 3 services in descending order by rating)
+
+BEGIN
+     1: Sort the services by rating in descending order
+        sortedServices = SORT services BY rating DESCENDING
+    
+     2: Get the first 3 services from sorted list
+        top3Services = TAKE first 3 items FROM sortedServices
+    
+    3: Return the result
+    RETURN top3Services
+END
